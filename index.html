@@ -1,400 +1,371 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2113.65">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #164fc7; -webkit-text-stroke: #164fc7}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #855504; -webkit-text-stroke: #855504}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #115d3e; -webkit-text-stroke: #115d3e}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #2e3133; -webkit-text-stroke: #2e3133}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #888f95; -webkit-text-stroke: #888f95}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #2e3133; -webkit-text-stroke: #2e3133; min-height: 16.0px}
-    span.s1 {font-kerning: none; background-color: #ffffff}
-    span.s2 {font-kerning: none; color: #2e3133; background-color: #ffffff; -webkit-text-stroke: 0px #2e3133}
-    span.s3 {font-kerning: none; color: #4d5055; background-color: #ffffff; -webkit-text-stroke: 0px #4d5055}
-    span.s4 {font-kerning: none; color: #855504; background-color: #ffffff; -webkit-text-stroke: 0px #855504}
-    span.s5 {font-kerning: none; color: #115d3e; background-color: #ffffff; -webkit-text-stroke: 0px #115d3e}
-    span.s6 {font-kerning: none; color: #164fc7; background-color: #ffffff; -webkit-text-stroke: 0px #164fc7}
-    span.s7 {font: 14.0px 'Apple SD Gothic Neo'; font-kerning: none; background-color: #ffffff}
-    span.s8 {font-kerning: none; color: #6624a5; background-color: #ffffff; -webkit-text-stroke: 0px #6624a5}
-    span.s9 {font-kerning: none}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나튜브대학 - 당신을 위한 6개의 나침반</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- React & ReactDOM -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- Babel -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+        body { font-family: 'Pretendard', sans-serif; background-color: #f8fafc; }
+        .tab-transition { transition: all 0.3s ease; }
+    </style>
 </head>
 <body>
-<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;</span><span class="s1">html</span><span class="s2"> </span><span class="s4">lang</span><span class="s3">=</span><span class="s5">"ko"</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s2"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s5">"UTF-8"</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s2"> </span><span class="s4">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s2"> </span><span class="s4">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">title</span><span class="s3">&gt;</span><span class="s7">나튜브대학</span><span class="s1"> - </span><span class="s7">당신을</span><span class="s1"> </span><span class="s7">위한</span><span class="s1"> 6</span><span class="s7">개의</span><span class="s1"> </span><span class="s7">나침반</span><span class="s3">&lt;/</span><span class="s6">title</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Tailwind CSS --&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- React &amp; ReactDOM --&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">crossorigin</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react@18/umd/react.development.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">crossorigin</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react-dom@18/umd/react-dom.development.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Babel --&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/@babel/standalone/babel.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">&lt;!-- Lucide Icons --&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/lucide@latest"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s8">@import</span><span class="s2"> </span><span class="s1">url</span><span class="s3">(</span><span class="s1">'https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css'</span><span class="s3">);</span></p>
-<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s6">body</span><span class="s2"> </span><span class="s3">{</span><span class="s2"> </span><span class="s1">font-family:</span><span class="s2"> </span><span class="s5">'Pretendard'</span><span class="s3">,</span><span class="s2"> </span><span class="s5">sans-serif</span><span class="s3">;</span><span class="s2"> </span><span class="s1">background-color:</span><span class="s2"> </span><span class="s5">#f8fafc</span><span class="s3">;</span><span class="s2"> </span><span class="s3">}</span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">.tab-transition</span><span class="s2"> </span><span class="s3">{</span><span class="s2"> </span><span class="s4">transition:</span><span class="s2"> </span><span class="s5">all</span><span class="s2"> </span><span class="s5">0.3s</span><span class="s2"> </span><span class="s5">ease</span><span class="s3">;</span><span class="s2"> </span><span class="s3">}</span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;</span><span class="s1">body</span><span class="s3">&gt;</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s2"> </span><span class="s4">id</span><span class="s3">=</span><span class="s1">"root"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s2"> </span><span class="s4">type</span><span class="s3">=</span><span class="s1">"text/babel"</span><span class="s3">&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const { useState, useEffect } = React;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>// Icons Components (Using Lucide SVG paths for simplicity in CDN setup)</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const Icon = ({ name }) =&gt; {</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>useEffect(() =&gt; { lucide.createIcons(); }, []);</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return &lt;i data-lucide={name} className="w-6 h-6 inline-block"&gt;&lt;/i&gt;;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const App = () =&gt; {</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const [activeTab, setActiveTab] = useState('intro');</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const tabs = [</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'intro', name: '</span><span class="s7">학과</span><span class="s1"> </span><span class="s7">소개</span><span class="s1">' },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'classroom', name: '</span><span class="s7">나의</span><span class="s1"> </span><span class="s7">강의실</span><span class="s1">' },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'register', name: '</span><span class="s7">수강</span><span class="s1"> </span><span class="s7">신청</span><span class="s1">' },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'community', name: '</span><span class="s7">커뮤니티</span><span class="s1">' }</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>];</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="min-h-screen flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{/* Header / GNB */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;header className="bg-white shadow-sm sticky top-0 z-50"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="flex justify-between items-center h-20"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex-shrink-0 flex items-center cursor-pointer" onClick={() =&gt; setActiveTab('intro')}&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mr-3"&gt;N&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span className="font-bold text-2xl tracking-tight text-gray-900"&gt;</span><span class="s7">나튜브대학</span><span class="s1">&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;nav className="hidden md:flex space-x-8"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>{tabs.map(tab =&gt; (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;button</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>key={tab.id}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>onClick={() =&gt; setActiveTab(tab.id)}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>className={`tab-transition pb-2 font-medium text-lg border-b-2 ${</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                                </span>activeTab === tab.id<span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                                </span>? 'border-blue-600 text-blue-600'<span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                                </span>: 'border-transparent text-gray-500 hover:text-gray-900 hover:border-gray-300'</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>}`}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>{tab.name}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>))}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/nav&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/header&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{/* Main Content Area */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;main className="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{activeTab === 'intro' &amp;&amp; &lt;IntroPage /&gt;}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{activeTab === 'classroom' &amp;&amp; &lt;ClassroomPage /&gt;}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{activeTab === 'register' &amp;&amp; &lt;RegisterPage /&gt;}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{activeTab === 'community' &amp;&amp; &lt;CommunityPage /&gt;}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/main&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{/* Footer */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;footer className="bg-gray-800 text-white py-8"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="max-w-7xl mx-auto px-4 text-center text-sm text-gray-400"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&amp;copy; 2026 </span><span class="s7">나튜브대학</span><span class="s1"> (Na-tube Univ). </span><span class="s7">당신의</span><span class="s1"> </span><span class="s7">위대한</span><span class="s1"> </span><span class="s7">성장을</span><span class="s1"> </span><span class="s7">응원합니다</span><span class="s1">.</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/footer&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>/* 1. </span><span class="s7">학과</span><span class="s1"> </span><span class="s7">소개</span><span class="s1"> </span><span class="s7">페이지</span><span class="s1"> */</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const IntroPage = () =&gt; {</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const depts = [</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ title: "</span><span class="s7">심리</span><span class="s1">/</span><span class="s7">마음</span><span class="s1"> </span><span class="s7">건강</span><span class="s1"> </span><span class="s7">학과</span><span class="s1">", desc: "</span><span class="s7">내</span><span class="s1"> </span><span class="s7">마음을</span><span class="s1"> </span><span class="s7">읽는</span><span class="s1"> </span><span class="s7">감각</span><span class="s1"> </span><span class="s7">키우기</span><span class="s1">", profs: "</span><span class="s7">박상미</span><span class="s1">, </span><span class="s7">윤홍균</span><span class="s1">, </span><span class="s7">나종호</span><span class="s1">", tags: ["#</span><span class="s7">번아웃</span><span class="s1">", "#</span><span class="s7">무기력극복</span><span class="s1">", "#</span><span class="s7">마음치유</span><span class="s1">"], icon: "heart", color: "text-red-500", bg: "bg-red-50" },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ title: "</span><span class="s7">자기계발</span><span class="s1">/</span><span class="s7">성장</span><span class="s1"> </span><span class="s7">학과</span><span class="s1">", desc: "</span><span class="s7">어제보다</span><span class="s1"> </span><span class="s7">나은</span><span class="s1"> </span><span class="s7">나를</span><span class="s1"> </span><span class="s7">만드는</span><span class="s1"> </span><span class="s7">기술</span><span class="s1">", profs: "</span><span class="s7">김익한</span><span class="s1">, </span><span class="s7">백희성</span><span class="s1">, </span><span class="s7">최유나</span><span class="s1">", tags: ["#</span><span class="s7">시간관리</span><span class="s1">", "#</span><span class="s7">루틴</span><span class="s1">", "#</span><span class="s7">성장마인드</span><span class="s1">"], icon: "trending-up", color: "text-green-500", bg: "bg-green-50" },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ title: "</span><span class="s7">인간관계</span><span class="s1">/</span><span class="s7">소통</span><span class="s1"> </span><span class="s7">학과</span><span class="s1">", desc: "</span><span class="s7">타인</span><span class="s1"> </span><span class="s7">사고력과</span><span class="s1"> </span><span class="s7">상처</span><span class="s1"> </span><span class="s7">없는</span><span class="s1"> </span><span class="s7">대화법</span><span class="s1">", profs: "</span><span class="s7">박재연</span><span class="s1">, </span><span class="s7">이금희</span><span class="s1">, </span><span class="s7">오은환</span><span class="s1">", tags: ["#</span><span class="s7">관계회복</span><span class="s1">", "#</span><span class="s7">대화법</span><span class="s1">", "#</span><span class="s7">타인사고력</span><span class="s1">"], icon: "users", color: "text-yellow-500", bg: "bg-yellow-50" },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ title: "</span><span class="s7">미래기술</span><span class="s1">/AI </span><span class="s7">학과</span><span class="s1">", desc: "AI </span><span class="s7">사피엔스</span><span class="s1"> </span><span class="s7">생존</span><span class="s1"> </span><span class="s7">전략</span><span class="s1">", profs: "</span><span class="s7">최재붕</span><span class="s1">, </span><span class="s7">조용민</span><span class="s1">, </span><span class="s7">한재권</span><span class="s1">", tags: ["#AI</span><span class="s7">업무활용</span><span class="s1">", "#</span><span class="s7">메타버스</span><span class="s1">", "#</span><span class="s7">미래생존</span><span class="s1">"], icon: "cpu", color: "text-blue-500", bg: "bg-blue-50" },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ title: "</span><span class="s7">비즈니스</span><span class="s1">/</span><span class="s7">커리어</span><span class="s1"> </span><span class="s7">학과</span><span class="s1">", desc: "</span><span class="s7">판을</span><span class="s1"> </span><span class="s7">뒤집는</span><span class="s1"> </span><span class="s7">게임</span><span class="s1"> </span><span class="s7">체인저</span><span class="s1">", profs: "</span><span class="s7">최장순</span><span class="s1">, </span><span class="s7">신재용</span><span class="s1">, </span><span class="s7">강대준</span><span class="s1">", tags: ["#</span><span class="s7">퍼스널브랜딩</span><span class="s1">", "#</span><span class="s7">커리어점프</span><span class="s1">", "#</span><span class="s7">리더십</span><span class="s1">"], icon: "briefcase", color: "text-purple-500", bg: "bg-purple-50" },</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ title: "</span><span class="s7">인문</span><span class="s1">/</span><span class="s7">교양</span><span class="s1"> </span><span class="s7">학과</span><span class="s1">", desc: "</span><span class="s7">인생의</span><span class="s1"> </span><span class="s7">빈칸을</span><span class="s1"> </span><span class="s7">채우는</span><span class="s1"> </span><span class="s7">사유</span><span class="s1">", profs: "</span><span class="s7">김정아</span><span class="s1">, </span><span class="s7">노명우</span><span class="s1">, </span><span class="s7">유영만</span><span class="s1">", tags: ["#</span><span class="s7">인문학적사고</span><span class="s1">", "#</span><span class="s7">철학</span><span class="s1">", "#</span><span class="s7">지적대화</span><span class="s1">"], icon: "book-open", color: "text-indigo-500", bg: "bg-indigo-50" }</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>];</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="animate-fade-in"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="text-center mb-12"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4"&gt;</span><span class="s7">당신을</span><span class="s1"> </span><span class="s7">위한</span><span class="s1"> 6</span><span class="s7">개의</span><span class="s1"> </span><span class="s7">나침반</span><span class="s1">&lt;/h2&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p className="text-lg text-gray-600"&gt;</span><span class="s7">어떤</span><span class="s1"> </span><span class="s7">학과를</span><span class="s1"> </span><span class="s7">선택해야</span><span class="s1"> </span><span class="s7">할지</span><span class="s1"> </span><span class="s7">고민되시나요</span><span class="s1">? </span><span class="s7">해시태그를</span><span class="s1"> </span><span class="s7">통해</span><span class="s1"> </span><span class="s7">내게</span><span class="s1"> </span><span class="s7">딱</span><span class="s1"> </span><span class="s7">맞는</span><span class="s1"> </span><span class="s7">길잡이를</span><span class="s1"> </span><span class="s7">찾아보세요</span><span class="s1">.&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{depts.map((dept, idx) =&gt; (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div key={idx} className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow cursor-pointer relative overflow-hidden group"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className={`absolute top-0 right-0 w-24 h-24 ${dept.bg} rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110`}&gt;&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className={`mb-4 relative z-10 ${dept.color}`}&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;Icon name={dept.icon} /&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h3 className="text-xl font-bold text-gray-900 mb-2 relative z-10"&gt;{dept.title}&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-md text-gray-700 font-medium mb-1"&gt;"{dept.desc}"&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-gray-500 mb-4"&gt;</span><span class="s7">강연자</span><span class="s1">: {dept.profs} </span><span class="s7">등</span><span class="s1">&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex flex-wrap gap-2 mt-auto"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>{dept.tags.map((tag, tIdx) =&gt; (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;span key={tIdx} className="bg-gray-100 text-gray-600 text-xs font-semibold px-2.5 py-1 rounded-full"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>{tag}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>))}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>))}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>/* 2. </span><span class="s7">나의</span><span class="s1"> </span><span class="s7">강의실</span><span class="s1"> </span><span class="s7">페이지</span><span class="s1"> */</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const ClassroomPage = () =&gt; {</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="animate-fade-in"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="mb-10"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 className="text-3xl font-extrabold text-gray-900 mb-2"&gt;</span><span class="s7">나만의</span><span class="s1"> </span><span class="s7">거인의</span><span class="s1"> </span><span class="s7">노트</span><span class="s1"> &amp; </span><span class="s7">마일리지</span><span class="s1"> </span><span class="s7">아워</span><span class="s1">&lt;/h2&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p className="text-gray-600"&gt;</span><span class="s7">나의</span><span class="s1"> </span><span class="s7">학습</span><span class="s1"> </span><span class="s7">진도를</span><span class="s1"> </span><span class="s7">관리하고</span><span class="s1"> </span><span class="s7">생각의</span><span class="s1"> </span><span class="s7">크기를</span><span class="s1"> </span><span class="s7">키워가는</span><span class="s1"> </span><span class="s7">대시보드입니다</span><span class="s1">.&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="grid grid-cols-1 lg:grid-cols-3 gap-8"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Left Column: Video &amp; Mileage Tracker */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="lg:col-span-2 space-y-6"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>{/* Video Player Mock */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="bg-black rounded-xl aspect-video flex items-center justify-center relative overflow-hidden shadow-lg"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="text-white text-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;Icon name="play-circle" /&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="mt-2 font-medium"&gt;</span><span class="s7">거인의</span><span class="s1"> </span><span class="s7">노트</span><span class="s1"> - </span><span class="s7">김익한</span><span class="s1"> </span><span class="s7">교수</span><span class="s1"> </span><span class="s7">강의</span><span class="s1"> </span><span class="s7">재생</span><span class="s1"> </span><span class="s7">중</span><span class="s1">...&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>{/* Mileage Hour Tracker */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="bg-white rounded-xl shadow-sm p-6 border border-gray-100"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex items-center justify-between mb-4"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h3 className="text-lg font-bold flex items-center text-gray-900"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;span className="text-blue-500 mr-2"&gt;&lt;Icon name="clock" /&gt;&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>'</span><span class="s7">마일리지</span><span class="s1"> </span><span class="s7">아워</span><span class="s1">' </span><span class="s7">트래커</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span className="text-sm font-bold text-blue-600"&gt;</span><span class="s7">총</span><span class="s1"> 420 </span><span class="s7">마일리지</span><span class="s1"> </span><span class="s7">적립</span><span class="s1">&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-gray-500 mb-4"&gt;</span><span class="s7">자투리</span><span class="s1"> </span><span class="s7">시간의</span><span class="s1"> </span><span class="s7">기적</span><span class="s1">! </span><span class="s7">최유나</span><span class="s1"> </span><span class="s7">변호사의</span><span class="s1"> </span><span class="s7">철학처럼</span><span class="s1"> </span><span class="s7">매일</span><span class="s1"> </span><span class="s7">조금씩</span><span class="s1"> </span><span class="s7">쌓아가는</span><span class="s1"> </span><span class="s7">나의</span><span class="s1"> </span><span class="s7">성장</span><span class="s1"> </span><span class="s7">마일리지입니다</span><span class="s1">.&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="w-full bg-gray-200 rounded-full h-4 mb-2"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div className="bg-gradient-to-r from-blue-400 to-blue-600 h-4 rounded-full" style={{width: '65%'}}&gt;&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex justify-between text-xs text-gray-500"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span&gt;</span><span class="s7">이번</span><span class="s1"> </span><span class="s7">주</span><span class="s1"> </span><span class="s7">목표</span><span class="s1">: 100</span><span class="s7">분</span><span class="s1">&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span&gt;</span><span class="s7">현재</span><span class="s1">: 65</span><span class="s7">분</span><span class="s1"> </span><span class="s7">달성</span><span class="s1">!&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Right Column: Notes &amp; Archive */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="space-y-6"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>{/* '</span><span class="s7">명시화</span><span class="s1">' </span><span class="s7">노트</span><span class="s1"> </span><span class="s7">패드</span><span class="s1"> */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="bg-white rounded-xl shadow-sm border border-gray-100 h-[300px] flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border-b border-gray-100 bg-gray-50 rounded-t-xl flex items-center justify-between"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h3 className="font-bold text-gray-900 flex items-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;span className="text-green-500 mr-2"&gt;&lt;Icon name="edit-3" /&gt;&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>'</span><span class="s7">명시화</span><span class="s1">' </span><span class="s7">노트</span><span class="s1"> </span><span class="s7">패드</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 flex-grow"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;textarea<span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>className="w-full h-full resize-none outline-none text-gray-700 bg-transparent placeholder-gray-400"<span class="Apple-converted-space"> </span></span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>placeholder="</span><span class="s7">김익한</span><span class="s1"> </span><span class="s7">교수의</span><span class="s1"> '</span><span class="s7">거인의</span><span class="s1"> </span><span class="s7">노트</span><span class="s1">' </span><span class="s7">철학</span><span class="s1">!&amp;#10;</span><span class="s7">강의를</span><span class="s1"> </span><span class="s7">들으며</span><span class="s1"> </span><span class="s7">머릿속</span><span class="s1"> </span><span class="s7">암묵지를</span><span class="s1"> </span><span class="s7">이곳에</span><span class="s1"> </span><span class="s7">꺼내어</span><span class="s1"> </span><span class="s7">고체화</span><span class="s1">(</span><span class="s7">명시화</span><span class="s1">) </span><span class="s7">해보세요</span><span class="s1">."</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&gt;&lt;/textarea&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-3 border-t border-gray-100 text-right"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;button className="bg-gray-900 text-white text-sm px-4 py-2 rounded-lg font-medium hover:bg-gray-800"&gt;</span><span class="s7">저장하기</span><span class="s1">&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>{/* </span><span class="s7">생각의</span><span class="s1"> '</span><span class="s7">발효</span><span class="s1">' </span><span class="s7">보관함</span><span class="s1"> */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="bg-amber-50 rounded-xl shadow-sm border border-amber-100 p-5"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h3 className="font-bold text-amber-900 flex items-center mb-3"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;span className="text-amber-600 mr-2"&gt;&lt;Icon name="archive" /&gt;&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">생각의</span><span class="s1"> '</span><span class="s7">발효</span><span class="s1">' </span><span class="s7">보관함</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-xs text-amber-700 mb-4 leading-relaxed"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">백희성</span><span class="s1"> </span><span class="s7">건축가의</span><span class="s1"> </span><span class="s7">기록법</span><span class="s1">. </span><span class="s7">당장</span><span class="s1"> </span><span class="s7">답을</span><span class="s1"> </span><span class="s7">찾지</span><span class="s1"> </span><span class="s7">못한</span><span class="s1"> </span><span class="s7">질문이나</span><span class="s1"> </span><span class="s7">깨달음을</span><span class="s1"> </span><span class="s7">적어두고</span><span class="s1"> </span><span class="s7">나중에</span><span class="s1"> </span><span class="s7">다시</span><span class="s1"> </span><span class="s7">열어</span><span class="s1"> </span><span class="s7">아이디어를</span><span class="s1"> </span><span class="s7">발효시켜</span><span class="s1"> </span><span class="s7">보세요</span><span class="s1">.</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;ul className="space-y-2"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;li className="bg-white p-3 rounded-lg text-sm text-gray-700 shadow-sm border border-amber-50 truncate flex items-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;span className="w-2 h-2 bg-amber-400 rounded-full mr-2"&gt;&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>AI </span><span class="s7">시대에</span><span class="s1"> </span><span class="s7">내</span><span class="s1"> </span><span class="s7">직업의</span><span class="s1"> </span><span class="s7">본질은</span><span class="s1"> </span><span class="s7">무엇일까</span><span class="s1">?</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/li&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;li className="bg-white p-3 rounded-lg text-sm text-gray-700 shadow-sm border border-amber-50 truncate flex items-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;span className="w-2 h-2 bg-amber-400 rounded-full mr-2"&gt;&lt;/span&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s7">타인</span><span class="s1"> </span><span class="s7">사고력을</span><span class="s1"> </span><span class="s7">기르기</span><span class="s1"> </span><span class="s7">위해</span><span class="s1"> </span><span class="s7">오늘</span><span class="s1"> </span><span class="s7">할</span><span class="s1"> </span><span class="s7">일</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/li&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/ul&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button className="w-full mt-4 border border-amber-300 text-amber-700 text-sm py-2 rounded-lg font-medium hover:bg-amber-100 transition-colors"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>+ </span><span class="s7">새</span><span class="s1"> </span><span class="s7">질문</span><span class="s1"> </span><span class="s7">보관하기</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>/* 3. </span><span class="s7">수강</span><span class="s1"> </span><span class="s7">신청</span><span class="s1"> </span><span class="s7">페이지</span><span class="s1"> */</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const RegisterPage = () =&gt; {</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const packages = [</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>id: "A",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>title: "</span><span class="s7">아무리</span><span class="s1"> </span><span class="s7">노력해도</span><span class="s1"> </span><span class="s7">무기력하고</span><span class="s1"> </span><span class="s7">우울할</span><span class="s1"> </span><span class="s7">때</span><span class="s1">",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>desc: "</span><span class="s7">지친</span><span class="s1"> </span><span class="s7">마음을</span><span class="s1"> </span><span class="s7">어루만지고</span><span class="s1"> </span><span class="s7">다시</span><span class="s1"> </span><span class="s7">일어설</span><span class="s1"> </span><span class="s7">힘을</span><span class="s1"> </span><span class="s7">얻는</span><span class="s1"> </span><span class="s7">심리</span><span class="s1"> </span><span class="s7">처방전</span><span class="s1">",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>lectures: ["</span><span class="s7">박상미</span><span class="s1"> - </span><span class="s7">우울한</span><span class="s1"> </span><span class="s7">마음도</span><span class="s1"> </span><span class="s7">습관입니다</span><span class="s1">", "</span><span class="s7">지나영</span><span class="s1"> - </span><span class="s7">무기력에서</span><span class="s1"> </span><span class="s7">헤어</span><span class="s1"> </span><span class="s7">나오는</span><span class="s1"> </span><span class="s7">법</span><span class="s1">", "</span><span class="s7">윤홍균</span><span class="s1"> - </span><span class="s7">인생이</span><span class="s1"> </span><span class="s7">꼬였다면</span><span class="s1"> </span><span class="s7">던지는</span><span class="s1"> </span><span class="s7">궁극의</span><span class="s1"> </span><span class="s7">질문</span><span class="s1">"],</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>color: "bg-blue-50 text-blue-800 border-blue-200",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>btn: "bg-blue-600 hover:bg-blue-700"</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>},</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>id: "B",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>title: "</span><span class="s7">나다움을</span><span class="s1"> </span><span class="s7">잃지</span><span class="s1"> </span><span class="s7">않으면서</span><span class="s1"> </span><span class="s7">관계의</span><span class="s1"> </span><span class="s7">꼬임을</span><span class="s1"> </span><span class="s7">풀고</span><span class="s1"> </span><span class="s7">싶을</span><span class="s1"> </span><span class="s7">때</span><span class="s1">",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>desc: "</span><span class="s7">타인을</span><span class="s1"> </span><span class="s7">이해하고</span><span class="s1"> </span><span class="s7">나를</span><span class="s1"> </span><span class="s7">지키는</span><span class="s1"> </span><span class="s7">실질적인</span><span class="s1"> </span><span class="s7">소통</span><span class="s1"> </span><span class="s7">기술</span><span class="s1"> </span><span class="s7">패키지</span><span class="s1">",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>lectures: ["</span><span class="s7">박재연</span><span class="s1"> - </span><span class="s7">상처</span><span class="s1"> </span><span class="s7">없는</span><span class="s1"> </span><span class="s7">대화법</span><span class="s1">", "</span><span class="s7">김윤나</span><span class="s1"> - </span><span class="s7">말의</span><span class="s1"> </span><span class="s7">시나리오</span><span class="s1">", "</span><span class="s7">오은환</span><span class="s1"> - </span><span class="s7">타인</span><span class="s1"> </span><span class="s7">사고력</span><span class="s1">"],</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>color: "bg-green-50 text-green-800 border-green-200",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>btn: "bg-green-600 hover:bg-green-700"</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>},</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>id: "C",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>title: "AI </span><span class="s7">시대</span><span class="s1">, </span><span class="s7">내</span><span class="s1"> </span><span class="s7">업의</span><span class="s1"> </span><span class="s7">위험도를</span><span class="s1"> </span><span class="s7">낮추고</span><span class="s1"> </span><span class="s7">싶을</span><span class="s1"> </span><span class="s7">때</span><span class="s1">",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>desc: "</span><span class="s7">급변하는</span><span class="s1"> </span><span class="s7">기술</span><span class="s1"> </span><span class="s7">속에서</span><span class="s1"> </span><span class="s7">흔들리지</span><span class="s1"> </span><span class="s7">않는</span><span class="s1"> </span><span class="s7">생존</span><span class="s1"> </span><span class="s7">전략과</span><span class="s1"> </span><span class="s7">마인드셋</span><span class="s1">",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>lectures: ["</span><span class="s7">최재붕</span><span class="s1"> - AI </span><span class="s7">사피엔스</span><span class="s1"> </span><span class="s7">생존</span><span class="s1"> </span><span class="s7">전략</span><span class="s1">", "</span><span class="s7">조용민</span><span class="s1"> - </span><span class="s7">언락</span><span class="s1"> </span><span class="s7">마인드셋</span><span class="s1">", "</span><span class="s7">강대준</span><span class="s1"> - C</span><span class="s7">의</span><span class="s1"> </span><span class="s7">유전자</span><span class="s1"> </span><span class="s7">탑재하기</span><span class="s1">"],</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>color: "bg-purple-50 text-purple-800 border-purple-200",</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>btn: "bg-purple-600 hover:bg-purple-700"</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>];</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="animate-fade-in"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="text-center mb-12"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4"&gt;</span><span class="s7">상황별</span><span class="s1"> </span><span class="s7">맞춤</span><span class="s1"> </span><span class="s7">커리큘럼</span><span class="s1"> </span><span class="s7">큐레이션</span><span class="s1">&lt;/h2&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p className="text-lg text-gray-600"&gt;</span><span class="s7">단순한</span><span class="s1"> </span><span class="s7">강의</span><span class="s1"> </span><span class="s7">나열이</span><span class="s1"> </span><span class="s7">아닙니다</span><span class="s1">. </span><span class="s7">지금</span><span class="s1"> </span><span class="s7">당신이</span><span class="s1"> </span><span class="s7">처한</span><span class="s1"> </span><span class="s7">상황에</span><span class="s1"> </span><span class="s7">가장</span><span class="s1"> </span><span class="s7">필요한</span><span class="s1"> </span><span class="s7">패키지를</span><span class="s1"> </span><span class="s7">제안합니다</span><span class="s1">.&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="space-y-6 max-w-4xl mx-auto"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{packages.map(pkg =&gt; (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div key={pkg.id} className={`border-2 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between ${pkg.color} transition-transform hover:-translate-y-1`}&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex-grow mb-6 md:mb-0 md:mr-8"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;div className="inline-block px-3 py-1 bg-white bg-opacity-50 rounded-full text-sm font-bold mb-3 shadow-sm"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s7">패키지</span><span class="s1"> {pkg.id}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h3 className="text-2xl font-bold mb-2"&gt;"{pkg.title}"&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="opacity-80 font-medium mb-4"&gt;{pkg.desc}&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ul className="space-y-2 bg-white bg-opacity-40 p-4 rounded-xl"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>{pkg.lectures.map((lec, idx) =&gt; (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;li key={idx} className="flex items-center text-sm font-medium"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                                </span>&lt;span className="mr-2"&gt;&lt;Icon name="check-circle" /&gt;&lt;/span&gt; {lec}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>&lt;/li&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>))}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/ul&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="flex-shrink-0 w-full md:w-auto"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;button className={`w-full md:w-48 py-4 px-6 text-white rounded-xl font-bold text-lg shadow-lg transition-colors ${pkg.btn}`}&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span></span><span class="s7">패키지</span><span class="s1"> </span><span class="s7">수강하기</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>))}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>/* 4. </span><span class="s7">커뮤니티</span><span class="s1"> </span><span class="s7">페이지</span><span class="s1"> */</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const CommunityPage = () =&gt; {</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="animate-fade-in"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="text-center mb-12"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4"&gt;</span><span class="s7">느슨하지만</span><span class="s1"> </span><span class="s7">안전한</span><span class="s1"> </span><span class="s7">지지적</span><span class="s1"> </span><span class="s7">연대</span><span class="s1">&lt;/h2&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p className="text-lg text-gray-600"&gt;</span><span class="s7">수강생들끼리</span><span class="s1"> </span><span class="s7">소통하며</span><span class="s1"> </span><span class="s7">서로를</span><span class="s1"> </span><span class="s7">응원하고</span><span class="s1"> </span><span class="s7">긍정적인</span><span class="s1"> </span><span class="s7">감정을</span><span class="s1"> </span><span class="s7">전염시키는</span><span class="s1"> </span><span class="s7">공간입니다</span><span class="s1">.&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Lounge 1 */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="h-32 bg-gradient-to-r from-blue-100 to-indigo-100 flex items-center justify-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm text-indigo-500"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;Icon name="message-circle" /&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="p-6 flex-grow flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h3 className="text-xl font-bold text-gray-900 mb-2"&gt;</span><span class="s7">라운지</span><span class="s1"> 1: '</span><span class="s7">타인</span><span class="s1"> </span><span class="s7">사고력</span><span class="s1">' </span><span class="s7">게시판</span><span class="s1">&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-gray-600 mb-4 flex-grow"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">단순히</span><span class="s1"> </span><span class="s7">내</span><span class="s1"> </span><span class="s7">주장만</span><span class="s1"> </span><span class="s7">하는</span><span class="s1"> </span><span class="s7">곳이</span><span class="s1"> </span><span class="s7">아닙니다</span><span class="s1">. </span><span class="s7">타인의</span><span class="s1"> </span><span class="s7">생각과</span><span class="s1"> </span><span class="s7">욕구를</span><span class="s1"> </span><span class="s7">이해하고</span><span class="s1"> </span><span class="s7">공감하는</span><span class="s1"> '</span><span class="s7">타인</span><span class="s1"> </span><span class="s7">사고력</span><span class="s1">'</span><span class="s7">을</span><span class="s1"> </span><span class="s7">기본</span><span class="s1"> </span><span class="s7">규칙</span><span class="s1">(Ground Rule)</span><span class="s7">으로</span><span class="s1"> </span><span class="s7">삼는</span><span class="s1"> </span><span class="s7">따뜻한</span><span class="s1"> </span><span class="s7">소통</span><span class="s1"> </span><span class="s7">공간입니다</span><span class="s1">.</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button className="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded-lg font-semibold transition-colors"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">입장하기</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Lounge 2 */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="h-32 bg-gradient-to-r from-rose-100 to-pink-100 flex items-center justify-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm text-pink-500"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;Icon name="coffee" /&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="p-6 flex-grow flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h3 className="text-xl font-bold text-gray-900 mb-2"&gt;</span><span class="s7">라운지</span><span class="s1"> 2: </span><span class="s7">나만의</span><span class="s1"> '</span><span class="s7">소도</span><span class="s1">' (</span><span class="s7">위로</span><span class="s1"> </span><span class="s7">장소</span><span class="s1">)&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-gray-600 mb-4 flex-grow"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">이호선</span><span class="s1"> </span><span class="s7">교수가</span><span class="s1"> </span><span class="s7">강조한</span><span class="s1"> </span><span class="s7">것처럼</span><span class="s1">, </span><span class="s7">지치고</span><span class="s1"> </span><span class="s7">힘들</span><span class="s1"> </span><span class="s7">때</span><span class="s1"> </span><span class="s7">누구의</span><span class="s1"> </span><span class="s7">방해도</span><span class="s1"> </span><span class="s7">받지</span><span class="s1"> </span><span class="s7">않고</span><span class="s1"> </span><span class="s7">들어와</span><span class="s1"> </span><span class="s7">위로받을</span><span class="s1"> </span><span class="s7">수</span><span class="s1"> </span><span class="s7">있는</span><span class="s1"> </span><span class="s7">안전한</span><span class="s1"> </span><span class="s7">익명</span><span class="s1"> </span><span class="s7">고민</span><span class="s1"> </span><span class="s7">상담</span><span class="s1"> </span><span class="s7">게시판입니다</span><span class="s1">.</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button className="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded-lg font-semibold transition-colors"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">입장하기</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Lounge 3 */}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="h-32 bg-gradient-to-r from-emerald-100 to-teal-100 flex items-center justify-center"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm text-teal-500"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;Icon name="award" /&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="p-6 flex-grow flex flex-col"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h3 className="text-xl font-bold text-gray-900 mb-2"&gt;</span><span class="s7">라운지</span><span class="s1"> 3: '</span><span class="s7">성장형</span><span class="s1"> </span><span class="s7">마인드셋</span><span class="s1">' </span><span class="s7">인증방</span><span class="s1">&lt;/h3&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-gray-600 mb-4 flex-grow"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">작은</span><span class="s1"> </span><span class="s7">성취</span><span class="s1">(</span><span class="s7">예</span><span class="s1">: </span><span class="s7">오늘</span><span class="s1"> 10</span><span class="s7">분</span><span class="s1"> </span><span class="s7">강의</span><span class="s1"> </span><span class="s7">수강</span><span class="s1"> </span><span class="s7">완료</span><span class="s1">)</span><span class="s7">를</span><span class="s1"> </span><span class="s7">올리고</span><span class="s1"> </span><span class="s7">서로</span><span class="s1"> </span><span class="s7">칭찬해</span><span class="s1"> </span><span class="s7">주며</span><span class="s1"> </span><span class="s7">긍정적인</span><span class="s1"> </span><span class="s7">감정을</span><span class="s1"> </span><span class="s7">전염시키는</span><span class="s1"> </span><span class="s7">성장</span><span class="s1"> </span><span class="s7">지향적</span><span class="s1"> </span><span class="s7">공간입니다</span><span class="s1">.</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/p&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button className="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded-lg font-semibold transition-colors"&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span></span><span class="s7">입장하기</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
-<p class="p6"><span class="s9"></span><br></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const root = ReactDOM.createRoot(document.getElementById('root'));</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>root.render(&lt;App /&gt;);</span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
-<p class="p6"><span class="s1"><span class="Apple-converted-space">    </span></span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p5"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">/* </span><span class="s7">추가적인</span><span class="s1"> CSS </span><span class="s7">애니메이션</span><span class="s1"> </span><span class="s7">처리</span><span class="s1"> */</span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">        </span></span><span class="s1">.animate-fade-in</span><span class="s2"> </span><span class="s3">{</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">            </span></span><span class="s4">animation:</span><span class="s2"> </span><span class="s1">fadeIn</span><span class="s2"> </span><span class="s1">0.4s</span><span class="s2"> </span><span class="s1">ease-in-out</span><span class="s3">;</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s8">@keyframes</span><span class="s1"> </span><span class="s5">fadeIn</span><span class="s1"> </span><span class="s3">{</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">            </span></span><span class="s1">from</span><span class="s2"> </span><span class="s3">{</span><span class="s2"> </span><span class="s4">opacity:</span><span class="s2"> </span><span class="s1">0</span><span class="s3">;</span><span class="s2"> </span><span class="s4">transform:</span><span class="s2"> </span><span class="s1">translateY(10px)</span><span class="s3">;</span><span class="s2"> </span><span class="s3">}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s5">to</span><span class="s1"> </span><span class="s3">{</span><span class="s1"> </span><span class="s4">opacity:</span><span class="s1"> </span><span class="s5">1</span><span class="s3">;</span><span class="s1"> </span><span class="s4">transform:</span><span class="s1"> </span><span class="s5">translateY(0)</span><span class="s3">;</span><span class="s1"> </span><span class="s3">}</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s3">}</span></p>
-<p class="p1"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
-<p class="p1"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        const { useState, useEffect } = React;
+
+        // Icons Components (Using Lucide SVG paths for simplicity in CDN setup)
+        const Icon = ({ name }) => {
+            useEffect(() => { lucide.createIcons(); }, []);
+            return <i data-lucide={name} className="w-6 h-6 inline-block"></i>;
+        };
+
+        const App = () => {
+            const [activeTab, setActiveTab] = useState('intro');
+
+            const tabs = [
+                { id: 'intro', name: '학과 소개' },
+                { id: 'classroom', name: '나의 강의실' },
+                { id: 'register', name: '수강 신청' },
+                { id: 'community', name: '커뮤니티' }
+            ];
+
+            return (
+                <div className="min-h-screen flex flex-col">
+                    {/* Header / GNB */}
+                    <header className="bg-white shadow-sm sticky top-0 z-50">
+                        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                            <div className="flex justify-between items-center h-20">
+                                <div className="flex-shrink-0 flex items-center cursor-pointer" onClick={() => setActiveTab('intro')}>
+                                    <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mr-3">N</div>
+                                    <span className="font-bold text-2xl tracking-tight text-gray-900">나튜브대학</span>
+                                </div>
+                                <nav className="hidden md:flex space-x-8">
+                                    {tabs.map(tab => (
+                                        <button
+                                            key={tab.id}
+                                            onClick={() => setActiveTab(tab.id)}
+                                            className={`tab-transition pb-2 font-medium text-lg border-b-2 ${
+                                                activeTab === tab.id 
+                                                ? 'border-blue-600 text-blue-600' 
+                                                : 'border-transparent text-gray-500 hover:text-gray-900 hover:border-gray-300'
+                                            }`}
+                                        >
+                                            {tab.name}
+                                        </button>
+                                    ))}
+                                </nav>
+                            </div>
+                        </div>
+                    </header>
+
+                    {/* Main Content Area */}
+                    <main className="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-10">
+                        {activeTab === 'intro' && <IntroPage />}
+                        {activeTab === 'classroom' && <ClassroomPage />}
+                        {activeTab === 'register' && <RegisterPage />}
+                        {activeTab === 'community' && <CommunityPage />}
+                    </main>
+
+                    {/* Footer */}
+                    <footer className="bg-gray-800 text-white py-8">
+                        <div className="max-w-7xl mx-auto px-4 text-center text-sm text-gray-400">
+                            &copy; 2026 나튜브대학 (Na-tube Univ). 당신의 위대한 성장을 응원합니다.
+                        </div>
+                    </footer>
+                </div>
+            );
+        };
+
+        /* 1. 학과 소개 페이지 */
+        const IntroPage = () => {
+            const depts = [
+                { title: "심리/마음 건강 학과", desc: "내 마음을 읽는 감각 키우기", profs: "박상미, 윤홍균, 나종호", tags: ["#번아웃", "#무기력극복", "#마음치유"], icon: "heart", color: "text-red-500", bg: "bg-red-50" },
+                { title: "자기계발/성장 학과", desc: "어제보다 나은 나를 만드는 기술", profs: "김익한, 백희성, 최유나", tags: ["#시간관리", "#루틴", "#성장마인드"], icon: "trending-up", color: "text-green-500", bg: "bg-green-50" },
+                { title: "인간관계/소통 학과", desc: "타인 사고력과 상처 없는 대화법", profs: "박재연, 이금희, 오은환", tags: ["#관계회복", "#대화법", "#타인사고력"], icon: "users", color: "text-yellow-500", bg: "bg-yellow-50" },
+                { title: "미래기술/AI 학과", desc: "AI 사피엔스 생존 전략", profs: "최재붕, 조용민, 한재권", tags: ["#AI업무활용", "#메타버스", "#미래생존"], icon: "cpu", color: "text-blue-500", bg: "bg-blue-50" },
+                { title: "비즈니스/커리어 학과", desc: "판을 뒤집는 게임 체인저", profs: "최장순, 신재용, 강대준", tags: ["#퍼스널브랜딩", "#커리어점프", "#리더십"], icon: "briefcase", color: "text-purple-500", bg: "bg-purple-50" },
+                { title: "인문/교양 학과", desc: "인생의 빈칸을 채우는 사유", profs: "김정아, 노명우, 유영만", tags: ["#인문학적사고", "#철학", "#지적대화"], icon: "book-open", color: "text-indigo-500", bg: "bg-indigo-50" }
+            ];
+
+            return (
+                <div className="animate-fade-in">
+                    <div className="text-center mb-12">
+                        <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">당신을 위한 6개의 나침반</h2>
+                        <p className="text-lg text-gray-600">어떤 학과를 선택해야 할지 고민되시나요? 해시태그를 통해 내게 딱 맞는 길잡이를 찾아보세요.</p>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {depts.map((dept, idx) => (
+                            <div key={idx} className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow cursor-pointer relative overflow-hidden group">
+                                <div className={`absolute top-0 right-0 w-24 h-24 ${dept.bg} rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110`}></div>
+                                <div className={`mb-4 relative z-10 ${dept.color}`}>
+                                    <Icon name={dept.icon} />
+                                </div>
+                                <h3 className="text-xl font-bold text-gray-900 mb-2 relative z-10">{dept.title}</h3>
+                                <p className="text-md text-gray-700 font-medium mb-1">"{dept.desc}"</p>
+                                <p className="text-sm text-gray-500 mb-4">강연자: {dept.profs} 등</p>
+                                <div className="flex flex-wrap gap-2 mt-auto">
+                                    {dept.tags.map((tag, tIdx) => (
+                                        <span key={tIdx} className="bg-gray-100 text-gray-600 text-xs font-semibold px-2.5 py-1 rounded-full">
+                                            {tag}
+                                        </span>
+                                    ))}
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            );
+        };
+
+        /* 2. 나의 강의실 페이지 */
+        const ClassroomPage = () => {
+            return (
+                <div className="animate-fade-in">
+                    <div className="mb-10">
+                        <h2 className="text-3xl font-extrabold text-gray-900 mb-2">나만의 거인의 노트 & 마일리지 아워</h2>
+                        <p className="text-gray-600">나의 학습 진도를 관리하고 생각의 크기를 키워가는 대시보드입니다.</p>
+                    </div>
+                    
+                    <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        {/* Left Column: Video & Mileage Tracker */}
+                        <div className="lg:col-span-2 space-y-6">
+                            {/* Video Player Mock */}
+                            <div className="bg-black rounded-xl aspect-video flex items-center justify-center relative overflow-hidden shadow-lg">
+                                <div className="text-white text-center">
+                                    <Icon name="play-circle" />
+                                    <p className="mt-2 font-medium">거인의 노트 - 김익한 교수 강의 재생 중...</p>
+                                </div>
+                            </div>
+
+                            {/* Mileage Hour Tracker */}
+                            <div className="bg-white rounded-xl shadow-sm p-6 border border-gray-100">
+                                <div className="flex items-center justify-between mb-4">
+                                    <h3 className="text-lg font-bold flex items-center text-gray-900">
+                                        <span className="text-blue-500 mr-2"><Icon name="clock" /></span>
+                                        '마일리지 아워' 트래커
+                                    </h3>
+                                    <span className="text-sm font-bold text-blue-600">총 420 마일리지 적립</span>
+                                </div>
+                                <p className="text-sm text-gray-500 mb-4">자투리 시간의 기적! 최유나 변호사의 철학처럼 매일 조금씩 쌓아가는 나의 성장 마일리지입니다.</p>
+                                <div className="w-full bg-gray-200 rounded-full h-4 mb-2">
+                                    <div className="bg-gradient-to-r from-blue-400 to-blue-600 h-4 rounded-full" style={{width: '65%'}}></div>
+                                </div>
+                                <div className="flex justify-between text-xs text-gray-500">
+                                    <span>이번 주 목표: 100분</span>
+                                    <span>현재: 65분 달성!</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Right Column: Notes & Archive */}
+                        <div className="space-y-6">
+                            {/* '명시화' 노트 패드 */}
+                            <div className="bg-white rounded-xl shadow-sm border border-gray-100 h-[300px] flex flex-col">
+                                <div className="p-4 border-b border-gray-100 bg-gray-50 rounded-t-xl flex items-center justify-between">
+                                    <h3 className="font-bold text-gray-900 flex items-center">
+                                        <span className="text-green-500 mr-2"><Icon name="edit-3" /></span>
+                                        '명시화' 노트 패드
+                                    </h3>
+                                </div>
+                                <div className="p-4 flex-grow">
+                                    <textarea 
+                                        className="w-full h-full resize-none outline-none text-gray-700 bg-transparent placeholder-gray-400" 
+                                        placeholder="김익한 교수의 '거인의 노트' 철학!&#10;강의를 들으며 머릿속 암묵지를 이곳에 꺼내어 고체화(명시화) 해보세요."
+                                    ></textarea>
+                                </div>
+                                <div className="p-3 border-t border-gray-100 text-right">
+                                    <button className="bg-gray-900 text-white text-sm px-4 py-2 rounded-lg font-medium hover:bg-gray-800">저장하기</button>
+                                </div>
+                            </div>
+
+                            {/* 생각의 '발효' 보관함 */}
+                            <div className="bg-amber-50 rounded-xl shadow-sm border border-amber-100 p-5">
+                                <h3 className="font-bold text-amber-900 flex items-center mb-3">
+                                    <span className="text-amber-600 mr-2"><Icon name="archive" /></span>
+                                    생각의 '발효' 보관함
+                                </h3>
+                                <p className="text-xs text-amber-700 mb-4 leading-relaxed">
+                                    백희성 건축가의 기록법. 당장 답을 찾지 못한 질문이나 깨달음을 적어두고 나중에 다시 열어 아이디어를 발효시켜 보세요.
+                                </p>
+                                <ul className="space-y-2">
+                                    <li className="bg-white p-3 rounded-lg text-sm text-gray-700 shadow-sm border border-amber-50 truncate flex items-center">
+                                        <span className="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+                                        AI 시대에 내 직업의 본질은 무엇일까?
+                                    </li>
+                                    <li className="bg-white p-3 rounded-lg text-sm text-gray-700 shadow-sm border border-amber-50 truncate flex items-center">
+                                        <span className="w-2 h-2 bg-amber-400 rounded-full mr-2"></span>
+                                        타인 사고력을 기르기 위해 오늘 할 일
+                                    </li>
+                                </ul>
+                                <button className="w-full mt-4 border border-amber-300 text-amber-700 text-sm py-2 rounded-lg font-medium hover:bg-amber-100 transition-colors">
+                                    + 새 질문 보관하기
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        /* 3. 수강 신청 페이지 */
+        const RegisterPage = () => {
+            const packages = [
+                {
+                    id: "A",
+                    title: "아무리 노력해도 무기력하고 우울할 때",
+                    desc: "지친 마음을 어루만지고 다시 일어설 힘을 얻는 심리 처방전",
+                    lectures: ["박상미 - 우울한 마음도 습관입니다", "지나영 - 무기력에서 헤어 나오는 법", "윤홍균 - 인생이 꼬였다면 던지는 궁극의 질문"],
+                    color: "bg-blue-50 text-blue-800 border-blue-200",
+                    btn: "bg-blue-600 hover:bg-blue-700"
+                },
+                {
+                    id: "B",
+                    title: "나다움을 잃지 않으면서 관계의 꼬임을 풀고 싶을 때",
+                    desc: "타인을 이해하고 나를 지키는 실질적인 소통 기술 패키지",
+                    lectures: ["박재연 - 상처 없는 대화법", "김윤나 - 말의 시나리오", "오은환 - 타인 사고력"],
+                    color: "bg-green-50 text-green-800 border-green-200",
+                    btn: "bg-green-600 hover:bg-green-700"
+                },
+                {
+                    id: "C",
+                    title: "AI 시대, 내 업의 위험도를 낮추고 싶을 때",
+                    desc: "급변하는 기술 속에서 흔들리지 않는 생존 전략과 마인드셋",
+                    lectures: ["최재붕 - AI 사피엔스 생존 전략", "조용민 - 언락 마인드셋", "강대준 - C의 유전자 탑재하기"],
+                    color: "bg-purple-50 text-purple-800 border-purple-200",
+                    btn: "bg-purple-600 hover:bg-purple-700"
+                }
+            ];
+
+            return (
+                <div className="animate-fade-in">
+                    <div className="text-center mb-12">
+                        <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">상황별 맞춤 커리큘럼 큐레이션</h2>
+                        <p className="text-lg text-gray-600">단순한 강의 나열이 아닙니다. 지금 당신이 처한 상황에 가장 필요한 패키지를 제안합니다.</p>
+                    </div>
+                    
+                    <div className="space-y-6 max-w-4xl mx-auto">
+                        {packages.map(pkg => (
+                            <div key={pkg.id} className={`border-2 rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between ${pkg.color} transition-transform hover:-translate-y-1`}>
+                                <div className="flex-grow mb-6 md:mb-0 md:mr-8">
+                                    <div className="inline-block px-3 py-1 bg-white bg-opacity-50 rounded-full text-sm font-bold mb-3 shadow-sm">
+                                        패키지 {pkg.id}
+                                    </div>
+                                    <h3 className="text-2xl font-bold mb-2">"{pkg.title}"</h3>
+                                    <p className="opacity-80 font-medium mb-4">{pkg.desc}</p>
+                                    <ul className="space-y-2 bg-white bg-opacity-40 p-4 rounded-xl">
+                                        {pkg.lectures.map((lec, idx) => (
+                                            <li key={idx} className="flex items-center text-sm font-medium">
+                                                <span className="mr-2"><Icon name="check-circle" /></span> {lec}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                                <div className="flex-shrink-0 w-full md:w-auto">
+                                    <button className={`w-full md:w-48 py-4 px-6 text-white rounded-xl font-bold text-lg shadow-lg transition-colors ${pkg.btn}`}>
+                                        패키지 수강하기
+                                    </button>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            );
+        };
+
+        /* 4. 커뮤니티 페이지 */
+        const CommunityPage = () => {
+            return (
+                <div className="animate-fade-in">
+                    <div className="text-center mb-12">
+                        <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">느슨하지만 안전한 지지적 연대</h2>
+                        <p className="text-lg text-gray-600">수강생들끼리 소통하며 서로를 응원하고 긍정적인 감정을 전염시키는 공간입니다.</p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                        {/* Lounge 1 */}
+                        <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col">
+                            <div className="h-32 bg-gradient-to-r from-blue-100 to-indigo-100 flex items-center justify-center">
+                                <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm text-indigo-500">
+                                    <Icon name="message-circle" />
+                                </div>
+                            </div>
+                            <div className="p-6 flex-grow flex flex-col">
+                                <h3 className="text-xl font-bold text-gray-900 mb-2">라운지 1: '타인 사고력' 게시판</h3>
+                                <p className="text-sm text-gray-600 mb-4 flex-grow">
+                                    단순히 내 주장만 하는 곳이 아닙니다. 타인의 생각과 욕구를 이해하고 공감하는 '타인 사고력'을 기본 규칙(Ground Rule)으로 삼는 따뜻한 소통 공간입니다.
+                                </p>
+                                <button className="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded-lg font-semibold transition-colors">
+                                    입장하기
+                                </button>
+                            </div>
+                        </div>
+
+                        {/* Lounge 2 */}
+                        <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col">
+                            <div className="h-32 bg-gradient-to-r from-rose-100 to-pink-100 flex items-center justify-center">
+                                <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm text-pink-500">
+                                    <Icon name="coffee" />
+                                </div>
+                            </div>
+                            <div className="p-6 flex-grow flex flex-col">
+                                <h3 className="text-xl font-bold text-gray-900 mb-2">라운지 2: 나만의 '소도' (위로 장소)</h3>
+                                <p className="text-sm text-gray-600 mb-4 flex-grow">
+                                    이호선 교수가 강조한 것처럼, 지치고 힘들 때 누구의 방해도 받지 않고 들어와 위로받을 수 있는 안전한 익명 고민 상담 게시판입니다.
+                                </p>
+                                <button className="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded-lg font-semibold transition-colors">
+                                    입장하기
+                                </button>
+                            </div>
+                        </div>
+
+                        {/* Lounge 3 */}
+                        <div className="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col">
+                            <div className="h-32 bg-gradient-to-r from-emerald-100 to-teal-100 flex items-center justify-center">
+                                <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-sm text-teal-500">
+                                    <Icon name="award" />
+                                </div>
+                            </div>
+                            <div className="p-6 flex-grow flex flex-col">
+                                <h3 className="text-xl font-bold text-gray-900 mb-2">라운지 3: '성장형 마인드셋' 인증방</h3>
+                                <p className="text-sm text-gray-600 mb-4 flex-grow">
+                                    작은 성취(예: 오늘 10분 강의 수강 완료)를 올리고 서로 칭찬해 주며 긍정적인 감정을 전염시키는 성장 지향적 공간입니다.
+                                </p>
+                                <button className="w-full bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 rounded-lg font-semibold transition-colors">
+                                    입장하기
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+    
+    <style>
+        /* 추가적인 CSS 애니메이션 처리 */
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
 </body>
 </html>
